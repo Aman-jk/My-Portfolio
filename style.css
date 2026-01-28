@@ -1,0 +1,364 @@
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    background: #f7f9fc;
+    color: #222;
+    transition: 0.3s ease-in-out;
+}
+/* NAVBAR LOGO */
+/* NAVBAR LOGO - PERFECT CIRCLE FIXED */
+.nav-logo {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center 30%;   /* face thoda niche */
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    margin-right: 10px;
+
+    border: 2px solid #6a00ff;
+    box-shadow: 0 0 8px rgba(106, 0, 255, 0.4);
+}
+
+
+
+/* ------------------------------ */
+/* THEME TOGGLE BUTTON */
+/* ------------------------------ */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 25px;
+    background: #6a0dad; /* Purple */
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 2000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.theme-toggle:hover {
+    background: #520a9c;
+}
+
+/* ------------------------------ */
+/* NAVBAR */
+/* ------------------------------ */
+.navbar {
+    padding: 15px 0;
+    background: #0b0f19 !important;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+    transition: 0.3s;
+}
+
+.navbar-brand {
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.nav-link {
+    color: #d6d6d6 !important;
+    margin-left: 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: #b57bff !important; /* Soft purple */
+}
+
+/* ------------------------------ */
+/* HERO SECTION */
+/* ------------------------------ */
+#home {
+    padding: 70px 0;
+    background: linear-gradient(to bottom, #ffffff, #eef3ff);
+    transition: 0.3s;
+}
+
+.bold-name {
+    color: #6a0dad; /* Purple */
+    font-weight: 700;
+}
+
+#home .lead {
+    font-size: 22px;
+    color: #555;
+}
+
+.btn-primary {
+    background: #6a0dad;
+    border: none;
+    padding: 12px 28px;
+    font-size: 18px;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #520a9c;
+}
+
+/* SECTION TITLES */
+h2 {
+    font-weight: 600;
+    font-size: 32px;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* ------------------------------ */
+/* SKILLS */
+/* ------------------------------ */
+#skills .row div {
+    margin-bottom: 15px;
+    font-size: 18px;
+    padding: 10px;
+    transition: 0.3s;
+}
+
+#skills .row div:hover {
+    background: #efe6ff;
+    border-radius: 8px;
+    transform: translateY(-4px);
+}
+
+/* ------------------------------ */
+/* PROJECTS */
+/* ------------------------------ */
+.project-img-wrapper {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.18);
+    transition: 0.4s;
+}
+
+.project-img-wrapper:hover {
+    transform: scale(1.03);
+}
+
+.project-img {
+    height: 230px;
+    object-fit: cover;
+    width: 100%;
+}
+
+.project-description {
+    position: absolute;
+    bottom: -100%;
+    left: 0;
+    right: 0;
+    background: rgba(60, 0, 120, 0.92);
+    padding: 18px;
+    color: white;
+    font-size: 14px;
+    transition: 0.4s;
+}
+
+.project-img-wrapper:hover .project-description {
+    bottom: 0;
+}
+
+/* ------------------------------ */
+/* EDUCATION */
+/* ------------------------------ */
+/* Light Mode Styling */
+.education-card {
+    background: #ffffff;
+    border-radius: 15px;
+    transition: transform 0.3s ease;
+    border-left: 5px solid #0d6efd !important; /* Blue side border for style */
+}
+
+.education-card:hover {
+    transform: translateY(-5px);
+}
+
+.edu-icon {
+    font-size: 3rem;
+}
+
+.college-name {
+    color: #6c757d; /* Muted color for light mode */
+}
+
+/* DARK MODE SPECIFIC STYLING */
+.dark-mode #education {
+    background-color: #121212; /* Dark background */
+}
+
+.dark-mode .education-card {
+    background: #1e1e1e; /* Darker card for contrast */
+    box-shadow: 0px 4px 15px rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .education-card h4 {
+    color: #ffffff; /* Headings white */
+}
+
+.dark-mode .college-name {
+    color: #bbbbbb; /* Muted text becomes light grey in dark mode */
+}
+
+.dark-mode .text-center.fw-bold {
+    color: #ffffff; /* Section title white */
+}
+
+/* ------------------------------ */
+/* CONTACT */
+/* ------------------------------ */
+#contact .btn-outline-primary {
+    padding: 12px 20px;
+    border-radius: 8px;
+    border-width: 2px;
+    font-size: 18px;
+    transition: 0.3s;
+    border-color: #6a0dad;
+    color: #6a0dad;
+}
+
+#contact .btn-outline-primary:hover {
+    background: #6a0dad;
+    color: white;
+}
+
+/* ------------------------------ */
+/* BACK TO TOP BUTTON */
+/* ------------------------------ */
+#backBtn {
+    display: none;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 999;
+    padding: 12px 18px;
+    background: #6a0dad;
+    border: none;
+    border-radius: 50px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    transition: 0.3s;
+}
+
+#backBtn:hover {
+    background: #520a9c;
+}
+
+/* ------------------------------ */
+/* DARK MODE */
+/* ------------------------------ */
+.dark-mode {
+    background: #0f0f17;
+    color: #e8e8e8;
+}
+
+/* Navbar Dark Mode */
+.dark-mode .navbar {
+    background: #171a23 !important;
+    box-shadow: 0 3px 18px rgba(255,255,255,0.08);
+}
+
+.dark-mode .nav-link {
+    color: #cfc9ff !important;
+}
+
+/* Hero Section Dark */
+.dark-mode #home {
+    background: linear-gradient(to bottom, #0f0f17, #1b1825);
+}
+
+.dark-mode .lead {
+    color: #d7d2ff;
+}
+
+/* Skills dark mode */
+.dark-mode #skills .row div:hover {
+    background: #2b2139;
+}
+
+/* Projects dark mode */
+.dark-mode .project-description {
+    background: rgba(140, 40, 255, 0.85);
+}
+
+/* Contact buttons */
+/* Contact Card Styling */
+.contact-card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: all 0.3s ease;
+    border: 1px solid #eee;
+    color: #333;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1) !important;
+    border-color: #0d6efd;
+}
+
+.contact-icon {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.github-icon { color: #333; }
+.linkedin-icon { color: #0077b5; }
+.email-icon { color: #ea4335; }
+
+/* Dark Mode Adjustment */
+.dark-mode .contact-card {
+    background: #1e1e1e;
+    border-color: #333;
+    color: #fff;
+}
+
+.dark-mode .contact-card h5 {
+    color: #fff;
+}
+
+.dark-mode .github-icon { color: #fff; }
+
+.profile-img-main {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    border: 8px solid #0d6efd;
+    box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    
+    /* Image ko upar karne ke liye ye line add karein */
+    margin-top: -30px; 
+
+    object-fit: cover; 
+    object-position: top; 
+}
+.portfolio-icon { 
+    color: #20c997; /* Teal green color jo professional lagta hai */
+}
+
+/* Dark Mode ke liye text color fix */
+.dark-mode .portfolio-icon {
+    color: #3ee6b8;
+}

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Srivastava</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+
+<body>
+
+<!-- Theme Toggle Button (CORRECT POSITION) -->
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container">
+
+        <!-- UPDATED: LOGO + PORTFOLIO TEXT -->
+      <a class="navbar-brand d-flex align-items-center fw-bold fs-4" href="#home">
+    <img src="profile.png" class="nav-logo" alt="">
+    <span class="ms-2">Portfolio</span>
+</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+
+    </div>
+</nav>
+
+
+<!-- Home Section -->
+<section id="home" class="py-5 bg-light home-section">
+    <div class="container">
+        <div class="row align-items-center text-md-start text-center">
+            
+            <div class="col-md-8">
+                <h1 class="display-4">Hi, I'm <span class="text-primary fw-bold">Aman Srivastava</span></h1>
+                <p class="lead">Python Developer • Machine Learning Enthusiast • Web Developer</p>
+                <a href="static/resume/resume.pdf" download class="btn btn-primary mt-3">
+                    Download Resume
+                </a>
+            </div>
+
+            <div class="col-md-4 mt-4 mt-md-0">
+                <img src="profile.png" alt="Aman Srivastava" class="profile-img-main">
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Skills -->
+<section id="skills" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-4">Skills</h2>
+
+        <div class="row text-center gy-3">
+            <div class="col-md-3">Python</div>
+            <div class="col-md-3">NumPy • Pandas</div>
+            <div class="col-md-3">Machine Learning</div>
+            <div class="col-md-3">Flask</div>
+            <div class="col-md-3">HTML • CSS • JavaScript</div>
+            <div class="col-md-3">MySQL</div>
+            <div class="col-md-3">Git & GitHub</div>
+            <div class="col-md-3">DSA </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Projects -->
+<section id="projects" class="py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-4">Projects</h2>
+
+        <div class="row g-4">
+
+             <div class="col-md-4">
+                <div class="project-img-wrapper">
+                    <img src="face.png" class="img-fluid project-img" alt="">
+                    <div class="project-description">
+                        <strong>Face Recognition Attendance System</strong><br>
+                        Tech: Tkinter, python,OpenCV,Jinja, SQLite
+                    </div>
+                </div>
+            </div>
+
+            
+
+            <div class="col-md-4">
+                <div class="project-img-wrapper">
+                    <img src="water_quality.png" class="img-fluid project-img" alt="">
+                    <div class="project-description">
+                        <strong>Water Quality Prediction</strong><br>
+                        Tech: Python, Pandas, Matplotlib, Sklearn
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-img-wrapper">
+                    <img src="weather.png" class="img-fluid project-img" alt="">
+                    <div class="project-description">
+                        <strong>weather Prediction</strong><br>
+                        Tech: Python, Pandas, Matplotlib, Sklearn
+                    </div>
+                </div>
+            </div>            
+
+            <div class="col-md-4">
+                <div class="project-img-wrapper">
+                    <img src="dibetes.png" class="img-fluid project-img" alt="">
+                    <div class="project-description">
+                        <strong>Diabetes Prediction</strong><br>
+                        Tech: HTML,CSS, JavaScript, python,Machine Learning
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-img-wrapper">
+                    <img src="fakenews.png" class="img-fluid project-img" alt="">
+                    <div class="project-description">
+                        <strong>Fake News Detection</strong><br>
+                        Tech: NLP, Python, Pandas, Matplotlib, Sklearn, Sklearn
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-img-wrapper">
+                    <img src="number_guess.png" class="img-fluid project-img" alt="">
+                    <div class="project-description">
+                        <strong>Number Guessing Game</strong><br>
+                        Tech: Python
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="project-img-wrapper">
+                    <img src="dsa.png" class="img-fluid project-img" alt="">
+                    <div class="project-description">
+                        <strong>DSA Repository</strong><br>
+                        Tech: Java
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+
+<!-- Education -->
+<section id="education" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Education</h2>
+        
+        <div class="row justify-content-center">
+            <div class="col-md-8 col-lg-6">
+                <div class="card education-card border-0 shadow-sm p-4">
+                    <div class="d-flex align-items-center">
+                        <div class="edu-icon me-4">
+                            🎓
+                        </div>
+                        <div>
+                            <h4 class="fw-bold mb-1">Bachelor of Computer Applications (BCA)</h4>
+                            <p class="mb-1 fs-5 college-name">United Institute of Management (FUGS) (2023-2026)</p>
+                            <span class="badge bg-primary">Final Year</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Contact -->
+<section id="contact" class="py-5">
+    <div class="container">
+        <h2 class="text-center mb-5 fw-bold">Let's Connect</h2>
+
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-3">
+                <a href="https://github.com/Aman-jk" target="_blank" class="contact-card shadow-sm text-decoration-none">
+                    <div class="contact-icon github-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h5>GitHub</h5>
+                    <p class="text-muted small">View My Code</p>
+                </a>
+            </div>
+
+            <div class="col-md-3">
+                <a href="https://www.linkedin.com/in/aman-srivastava-229376312" target="_blank" class="contact-card shadow-sm text-decoration-none">
+                    <div class="contact-icon linkedin-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <h5>LinkedIn</h5>
+                    <p class="text-muted small">Professional Network</p>
+                </a>
+            </div>
+
+            <div class="col-md-3">
+                <a href="mailto:amansrivastava1306@gmail.com" class="contact-card shadow-sm text-decoration-none">
+                    <div class="contact-icon email-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h5>Email</h5>
+                    <p class="text-muted small">Send a Message</p>
+                </a>
+            </div>
+            <div class="col-md-3">
+    <a href="#" class="contact-card shadow-sm text-decoration-none" onclick="copyLink(event)">
+        <div class="contact-icon portfolio-icon">
+            <i class="fas fa-globe"></i>
+        </div>
+        <h5>My Portfolio</h5>
+        <p class="text-muted small" id="linkText">Copy Live Link</p>
+    </a>
+</div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Back To Top -->
+<button onclick="scrollToTop()" id="backBtn" title="Top">Top</button>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+    function toggleTheme() {
+        document.body.classList.toggle("dark-mode");
+
+        const mode = document.body.classList.contains("dark-mode") ? "🌞" : "🌙";
+        document.querySelector(".theme-toggle").textContent = mode;
+    }
+
+    const btn = document.getElementById("backBtn");
+
+    window.onscroll = () => {
+        btn.style.display = (document.documentElement.scrollTop > 20) ? "block" : "none";
+    };
+
+    function scrollToTop() {
+        document.documentElement.scrollTop = 0;
+    }
+</script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+</body>
+</html>
